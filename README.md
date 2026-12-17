@@ -369,6 +369,12 @@ git tag -d v1.0
 # Recreate as annotated tag
 git tag -a v1.0 -m "Version 1.0 release"
 
+#update normal tag to anotated tag
+git tag -f -a v1.0 -m "changing normal to anontated"
+
+#pushing changed tag
+git push origin v1.0 force
+
 # Push updated tag
 git push origin v1.0 --force
 
